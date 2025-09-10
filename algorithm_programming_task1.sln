@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "algorithm_programming_task1", "algorithm_programming_task1\algorithm_programming_task1.csproj", "{7D8496DB-7E7B-4A98-880A-BA069AD6AFFB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7D8496DB-7E7B-4A98-880A-BA069AD6AFFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D8496DB-7E7B-4A98-880A-BA069AD6AFFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D8496DB-7E7B-4A98-880A-BA069AD6AFFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D8496DB-7E7B-4A98-880A-BA069AD6AFFB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {09A17B1B-0782-4E9B-B57B-74D46084049F}
+	EndGlobalSection
+EndGlobal
